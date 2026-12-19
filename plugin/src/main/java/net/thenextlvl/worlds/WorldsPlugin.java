@@ -124,7 +124,6 @@ public final class WorldsPlugin extends JavaPlugin implements PluginAccess, Worl
     @Override
     public void onLoad() {
         createPresetsFolder();
-        versionChecker.checkVersion();
     }
 
     @Override
